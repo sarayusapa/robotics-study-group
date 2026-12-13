@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" role="img" aria-labelledby="title desc">
+  <title id="title">Global token versus patch tokens with a block-causal mask</title>
+  <desc id="desc">A frozen ViT turns each frame into a grid of patch tokens. A global policy pools them into one vector, losing where things are. Patch Policy keeps every patch token and uses a block-causal attention mask: tokens attend to all tokens in their own frame and in earlier frames, never in later frames.</desc>
+  <defs><marker id="pp" markerWidth="8" markerHeight="8" refX="7" refY="2.5" orient="auto"><path d="M0 0 L7 2.5 L0 5 z" fill="#8b95a5"/></marker></defs>
+  <!-- frame and patch grid -->
+  <rect x="20" y="110" width="80" height="80" rx="6" fill="none" stroke="#8b95a5" stroke-width="1.5"/>
+  <rect x="44" y="140" width="22" height="22" rx="3" fill="#e0776f" fill-opacity="0.5"/>
+  <circle cx="80" cy="128" r="6" fill="#8b7cf6" fill-opacity="0.6"/>
+  <rect x="125" y="125" width="60" height="50" rx="8" fill="#8b95a5" fill-opacity="0.10" stroke="#8b95a5" stroke-width="1.5"/>
+  <g stroke="#14b8a6" stroke-width="1" fill="#14b8a6" fill-opacity="0.10">
+    <rect x="210" y="110" width="80" height="80" rx="4"/>
+  </g>
+  <g stroke="#14b8a6" stroke-width="0.8" opacity="0.7">
+    <line x1="230" y1="110" x2="230" y2="190"/><line x1="250" y1="110" x2="250" y2="190"/><line x1="270" y1="110" x2="270" y2="190"/>
+    <line x1="210" y1="130" x2="290" y2="130"/><line x1="210" y1="150" x2="290" y2="150"/><line x1="210" y1="170" x2="290" y2="170"/>
+  </g>
+  <rect x="230" y="150" width="20" height="20" fill="#e0776f" fill-opacity="0.45"/>
+  <rect x="270" y="110" width="20" height="20" fill="#8b7cf6" fill-opacity="0.45"/>
+  <!-- global path -->
+  <rect x="330" y="40" width="34" height="34" rx="6" fill="#8b95a5" fill-opacity="0.25" stroke="#8b95a5" stroke-width="1.5"/>
+  <rect x="390" y="36" width="110" height="42" rx="8" fill="none" stroke="#8b95a5" stroke-width="1.5"/>
+  <!-- patch path -->
+  <rect x="330" y="214" width="170" height="52" rx="10" fill="#14b8a6" fill-opacity="0.12" stroke="#14b8a6" stroke-width="1.5"/>
+  <g fill="none" stroke="#8b95a5" stroke-width="1.5" marker-end="url(#pp)">
+    <path d="M100 150 H117"/><path d="M185 150 H202"/>
+    <path d="M290 130 C310 110 310 57 322 57"/><path d="M364 57 H382"/>
+    <path d="M290 170 C310 190 310 240 322 240"/>
+  </g>
+  <g font-family="DM Sans, sans-serif" text-anchor="middle" fill="#8b95a5">
+    <text x="60" y="208" font-size="12">frame o<tspan font-size="9" dy="2">t</tspan></text>
+    <text x="155" y="146" font-size="12">frozen</text><text x="155" y="162" font-size="12">ViT</text>
+    <text x="250" y="208" font-size="12">patch tokens</text><text x="250" y="222" font-size="11">16×16 = 256 per frame</text>
+    <text x="347" y="94" font-size="11">1 token</text>
+    <text x="445" y="54" font-size="12">global policy</text><text x="445" y="69" font-size="11">CLS / avg pool</text>
+    <text x="415" y="111" font-size="11" font-style="italic" fill="#e0776f">pooling loses where the block is</text>
+    <text x="415" y="236" font-size="12">transformer policy</text><text x="415" y="252" font-size="11">all patches · block-causal</text>
+    <text x="415" y="290" font-size="11" font-style="italic" fill="#14b8a6">+ DP or VQ-BeT head → action chunk</text>
+  </g>
+  <!-- block-causal mask: 3 frames × 3 tokens = 9×9, cell 18px at x0=560,y0=60 -->
+  <g font-family="DM Sans, sans-serif" font-size="12" text-anchor="middle" fill="#8b95a5">
+    <text x="641" y="30" font-weight="600">block-causal mask</text>
+    <text x="641" y="46" font-size="11">row attends to column?</text>
+  </g>
+  <g fill="#14b8a6" fill-opacity="0.55">
+    <!-- frame 1 rows (0-2): cols 0-2 -->
+    <rect x="560" y="60" width="54" height="54"/>
+    <!-- frame 2 rows (3-5): cols 0-5 -->
+    <rect x="560" y="114" width="108" height="54"/>
+    <!-- frame 3 rows (6-8): cols 0-8 -->
+    <rect x="560" y="168" width="162" height="54"/>
+  </g>
+  <g stroke="#8b95a5" stroke-width="0.6" opacity="0.6">
+    <line x1="578" y1="60" x2="578" y2="222"/><line x1="596" y1="60" x2="596" y2="222"/><line x1="632" y1="60" x2="632" y2="222"/><line x1="650" y1="60" x2="650" y2="222"/><line x1="686" y1="60" x2="686" y2="222"/><line x1="704" y1="60" x2="704" y2="222"/>
+    <line x1="560" y1="78" x2="722" y2="78"/><line x1="560" y1="96" x2="722" y2="96"/><line x1="560" y1="132" x2="722" y2="132"/><line x1="560" y1="150" x2="722" y2="150"/><line x1="560" y1="186" x2="722" y2="186"/><line x1="560" y1="204" x2="722" y2="204"/>
+  </g>
+  <g fill="none" stroke="#8b95a5" stroke-width="1.5">
+    <rect x="560" y="60" width="162" height="162"/>
+    <line x1="614" y1="60" x2="614" y2="222"/><line x1="668" y1="60" x2="668" y2="222"/>
+    <line x1="560" y1="114" x2="722" y2="114"/><line x1="560" y1="168" x2="722" y2="168"/>
+  </g>
+  <g font-family="DM Sans, sans-serif" font-size="11" text-anchor="middle" fill="#8b95a5">
+    <text x="587" y="238">frame 1</text><text x="641" y="238">frame 2</text><text x="695" y="238">frame 3</text>
+    <text x="548" y="91" text-anchor="end">frame 1</text><text x="548" y="145" text-anchor="end">frame 2</text><text x="548" y="199" text-anchor="end">frame 3</text>
+    <text x="641" y="264">bidirectional within a frame,</text>
+    <text x="641" y="278">causal across frames</text>
+    <text x="641" y="300" font-style="italic">same mask as the DINO-WM predictor</text>
+  </g>
+</svg>

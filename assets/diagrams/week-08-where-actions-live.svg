@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" role="img" aria-labelledby="title desc">
+  <title id="title">Where actions live</title>
+  <desc id="desc">Four ways to connect a world model to actions. Action-conditioned world model: actions are an input and future states come out. World action model: one model jointly outputs future video and actions. Video action model: a frozen video backbone produces features and an inverse dynamics model decodes actions. JEPA auxiliary: a VLA outputs actions while a training-only latent predictor uses its action tokens to forecast future embeddings.</desc>
+  <defs><marker id="wa" markerWidth="8" markerHeight="8" refX="7" refY="2.5" orient="auto"><path d="M0 0 L7 2.5 L0 5 z" fill="#8b95a5"/></marker></defs>
+  <g font-family="DM Sans, sans-serif" fill="#8b95a5">
+    <text x="20" y="40" font-size="13" font-weight="600">AC-WM</text><text x="20" y="56" font-size="11" font-style="italic">actions in</text>
+    <text x="20" y="132" font-size="13" font-weight="600">WAM</text><text x="20" y="148" font-size="11" font-style="italic">actions out, jointly</text>
+    <text x="20" y="224" font-size="13" font-weight="600">VAM</text><text x="20" y="240" font-size="11" font-style="italic">actions read from video</text>
+    <text x="20" y="316" font-size="13" font-weight="600">JEPA auxiliary</text><text x="20" y="332" font-size="11" font-style="italic">world model trains,</text><text x="20" y="346" font-size="11" font-style="italic">then disappears</text>
+  </g>
+  <g stroke="#8b95a5" stroke-width="1" opacity="0.4" stroke-dasharray="3 4">
+    <line x1="20" y1="88" x2="740" y2="88"/><line x1="20" y1="180" x2="740" y2="180"/><line x1="20" y1="272" x2="740" y2="272"/>
+  </g>
+  <!-- inputs -->
+  <g fill="none" stroke="#8b95a5" stroke-width="1.5">
+    <rect x="170" y="24" width="110" height="44" rx="8"/>
+    <rect x="170" y="116" width="110" height="44" rx="8"/>
+    <rect x="170" y="208" width="110" height="44" rx="8"/>
+    <rect x="170" y="292" width="110" height="44" rx="8"/>
+  </g>
+  <!-- AC-WM -->
+  <rect x="310" y="24" width="150" height="44" rx="10" fill="#14b8a6" fill-opacity="0.12" stroke="#14b8a6" stroke-width="1.5"/>
+  <rect x="490" y="24" width="100" height="44" rx="8" fill="none" stroke="#14b8a6" stroke-width="1.5"/>
+  <rect x="620" y="24" width="120" height="44" rx="8" fill="#8b95a5" fill-opacity="0.10" stroke="#8b95a5" stroke-width="1.5"/>
+  <!-- WAM -->
+  <rect x="310" y="116" width="205" height="44" rx="10" fill="#e0776f" fill-opacity="0.12" stroke="#e0776f" stroke-width="1.5"/>
+  <rect x="550" y="100" width="90" height="32" rx="8" fill="none" stroke="#e0776f" stroke-width="1.5"/>
+  <rect x="550" y="144" width="90" height="32" rx="8" fill="#8b7cf6" fill-opacity="0.12" stroke="#8b7cf6" stroke-width="1.5"/>
+  <!-- VAM -->
+  <rect x="310" y="208" width="150" height="44" rx="10" fill="#e0776f" fill-opacity="0.12" stroke="#e0776f" stroke-width="1.5"/>
+  <rect x="490" y="208" width="90" height="44" rx="8" fill="none" stroke="#e0776f" stroke-width="1.5"/>
+  <rect x="610" y="208" width="60" height="44" rx="8" fill="#d9a441" fill-opacity="0.14" stroke="#d9a441" stroke-width="1.5"/>
+  <rect x="690" y="208" width="50" height="44" rx="8" fill="#8b7cf6" fill-opacity="0.12" stroke="#8b7cf6" stroke-width="1.5"/>
+  <!-- JEPA aux -->
+  <rect x="310" y="292" width="120" height="44" rx="10" fill="#8b95a5" fill-opacity="0.10" stroke="#8b95a5" stroke-width="1.5"/>
+  <rect x="460" y="292" width="110" height="44" rx="8" fill="#8b95a5" fill-opacity="0.10" stroke="#8b95a5" stroke-width="1.5"/>
+  <rect x="600" y="292" width="140" height="44" rx="8" fill="#8b7cf6" fill-opacity="0.12" stroke="#8b7cf6" stroke-width="1.5"/>
+  <rect x="460" y="350" width="280" height="40" rx="8" fill="#14b8a6" fill-opacity="0.08" stroke="#14b8a6" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <g fill="none" stroke="#8b95a5" stroke-width="1.5" marker-end="url(#wa)">
+    <path d="M280 46 H302"/><path d="M460 46 H482"/><path d="M590 46 H612"/>
+    <path d="M280 138 H302"/><path d="M515 132 L542 118"/><path d="M515 144 L542 158"/>
+    <path d="M280 230 H302"/><path d="M460 230 H482"/><path d="M580 230 H602"/><path d="M670 230 H682"/>
+    <path d="M280 314 H302"/><path d="M430 314 H452"/><path d="M570 314 H592"/>
+    <path d="M370 336 V370 H452" stroke-dasharray="4 3"/>
+  </g>
+  <g font-family="DM Sans, sans-serif" font-size="12" text-anchor="middle" fill="#8b95a5">
+    <text x="225" y="43">o<tspan font-size="9" dy="2">t</tspan><tspan dy="-2"> + planned</tspan></text><text x="225" y="58">actions a<tspan font-size="9" dy="2">t:t+H</tspan></text>
+    <text x="385" y="43">world model</text><text x="385" y="58" font-size="11">p(s<tspan font-size="9" dy="2">t+1</tspan><tspan dy="-2"> | s</tspan><tspan font-size="9" dy="2">t</tspan><tspan dy="-2">, a</tspan><tspan font-size="9" dy="2">t</tspan><tspan dy="-2">)</tspan></text>
+    <text x="540" y="50">future states</text>
+    <text x="680" y="43">plan / RL</text><text x="680" y="58" font-size="11">Dreamer · V-JEPA 2-AC</text>
+    <text x="225" y="135">o<tspan font-size="9" dy="2">≤t</tspan><tspan dy="-2"> + text</tspan></text><text x="225" y="150" font-size="11">instruction</text>
+    <text x="412" y="135">joint video-action model</text><text x="412" y="150" font-size="11">DreamZero · LingBot-VA · Fast-WAM</text>
+    <text x="595" y="120">video</text>
+    <text x="595" y="164">actions</text>
+    <text x="225" y="227">o<tspan font-size="9" dy="2">≤t</tspan><tspan dy="-2"> + text</tspan></text><text x="225" y="242" font-size="11">instruction</text>
+    <text x="385" y="227">video backbone</text><text x="385" y="242" font-size="11">internet-pretrained</text>
+    <text x="535" y="227">latent video</text><text x="535" y="242" font-size="11">features</text>
+    <text x="640" y="234">IDM</text>
+    <text x="715" y="234" font-size="11">actions</text>
+    <text x="225" y="311">o<tspan font-size="9" dy="2">t</tspan><tspan dy="-2"> + text</tspan></text><text x="225" y="326" font-size="11">instruction</text>
+    <text x="370" y="311">VLA backbone</text><text x="370" y="326" font-size="11">Qwen3-VL</text>
+    <text x="515" y="311">action head</text><text x="515" y="326" font-size="11">flow-matching DiT</text>
+    <text x="670" y="318">actions</text>
+    <text x="600" y="368" font-size="11">action tokens → predict V-JEPA 2 embeddings of</text><text x="600" y="382" font-size="11">future frames · training only (VLA-JEPA)</text>
+  </g>
+</svg>
