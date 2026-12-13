@@ -1,41 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" role="img" aria-labelledby="title desc">
   <title id="title">Pixels versus latents</title>
   <desc id="desc">Top: a generative world model decodes a predicted next frame and compares it with the real next frame in pixel space. Bottom: a predictive (JEPA) world model predicts the next embedding and compares it with a stop-gradient encoding of the real next frame; there is no decoder. A spectrum below places methods from pixel space to embedding space.</desc>
+  <rect width="100%" height="100%" fill="#ffffff"/>
   <defs>
-    <marker id="pl" markerWidth="8" markerHeight="8" refX="7" refY="2.5" orient="auto"><path d="M0 0 L7 2.5 L0 5 z" fill="#8b95a5"/></marker>
-    <linearGradient id="spec" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#e0776f"/><stop offset="1" stop-color="#14b8a6"/></linearGradient>
+    <marker id="pl" markerWidth="8" markerHeight="8" refX="7" refY="2.5" orient="auto"><path d="M0 0 L7 2.5 L0 5 z" fill="#475569"/></marker>
+    <linearGradient id="spec" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#b3261e"/><stop offset="1" stop-color="#0f766e"/></linearGradient>
   </defs>
   <g font-family="DM Sans, sans-serif" font-size="13" font-weight="600">
-    <text x="20" y="24" fill="#e0776f">GENERATIVE — the loss compares pixels</text>
-    <text x="20" y="170" fill="#14b8a6">PREDICTIVE (JEPA) — the loss compares embeddings</text>
+    <text x="20" y="24" fill="#b3261e">GENERATIVE — the loss compares pixels</text>
+    <text x="20" y="170" fill="#0f766e">PREDICTIVE (JEPA) — the loss compares embeddings</text>
   </g>
   <!-- shared input boxes -->
-  <g fill="none" stroke="#8b95a5" stroke-width="1.5">
+  <g fill="none" stroke="#475569" stroke-width="1.5">
     <rect x="20" y="44" width="60" height="50" rx="8"/>
     <rect x="20" y="190" width="60" height="50" rx="8"/>
     <rect x="670" y="44" width="70" height="50" rx="8"/>
     <rect x="670" y="190" width="70" height="50" rx="8"/>
   </g>
-  <g fill="#8b95a5" fill-opacity="0.10" stroke="#8b95a5" stroke-width="1.5">
+  <g fill="#475569" fill-opacity="0.10" stroke="#475569" stroke-width="1.5">
     <rect x="105" y="44" width="95" height="50" rx="10"/>
     <rect x="225" y="44" width="105" height="50" rx="10"/>
     <rect x="105" y="190" width="95" height="50" rx="10"/>
     <rect x="225" y="190" width="105" height="50" rx="10"/>
   </g>
   <!-- generative specific -->
-  <rect x="355" y="44" width="100" height="50" rx="10" fill="#e0776f" fill-opacity="0.14" stroke="#e0776f" stroke-width="1.5"/>
-  <rect x="478" y="49" width="44" height="40" rx="6" fill="#e0776f" fill-opacity="0.10" stroke="#e0776f" stroke-width="1.5" stroke-dasharray="4 3"/>
-  <rect x="548" y="47" width="96" height="44" rx="8" fill="#d9a441" fill-opacity="0.14" stroke="#d9a441" stroke-width="1.5"/>
+  <rect x="355" y="44" width="100" height="50" rx="10" fill="#b3261e" fill-opacity="0.14" stroke="#b3261e" stroke-width="1.5"/>
+  <rect x="478" y="49" width="44" height="40" rx="6" fill="#b3261e" fill-opacity="0.10" stroke="#b3261e" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <rect x="548" y="47" width="96" height="44" rx="8" fill="#a15c07" fill-opacity="0.14" stroke="#a15c07" stroke-width="1.5"/>
   <!-- predictive specific -->
-  <rect x="355" y="190" width="100" height="50" rx="10" fill="#14b8a6" fill-opacity="0.14" stroke="#14b8a6" stroke-width="1.5"/>
-  <rect x="548" y="193" width="96" height="44" rx="8" fill="#d9a441" fill-opacity="0.14" stroke="#d9a441" stroke-width="1.5"/>
-  <rect x="560" y="268" width="180" height="40" rx="10" fill="#14b8a6" fill-opacity="0.08" stroke="#14b8a6" stroke-width="1.5" stroke-dasharray="4 3"/>
-  <g fill="none" stroke="#8b95a5" stroke-width="1.5" marker-end="url(#pl)">
+  <rect x="355" y="190" width="100" height="50" rx="10" fill="#0f766e" fill-opacity="0.14" stroke="#0f766e" stroke-width="1.5"/>
+  <rect x="548" y="193" width="96" height="44" rx="8" fill="#a15c07" fill-opacity="0.14" stroke="#a15c07" stroke-width="1.5"/>
+  <rect x="560" y="268" width="180" height="40" rx="10" fill="#0f766e" fill-opacity="0.08" stroke="#0f766e" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <g fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#pl)">
     <path d="M80 69 H97"/><path d="M200 69 H217"/><path d="M330 69 H347"/><path d="M455 69 H470"/><path d="M522 69 H540"/><path d="M670 69 H652"/>
     <path d="M80 215 H97"/><path d="M200 215 H217"/><path d="M330 215 H347"/><path d="M455 215 H540"/>
     <path d="M705 240 V260"/><path d="M600 268 V245"/>
   </g>
-  <g font-family="DM Sans, sans-serif" font-size="13" text-anchor="middle" fill="#8b95a5">
+  <g font-family="DM Sans, sans-serif" font-size="13" text-anchor="middle" fill="#475569">
     <text x="50" y="74">o<tspan font-size="10" dy="3">t</tspan></text>
     <text x="152" y="65">encoder</text><text x="152" y="82" font-size="11">(optional)</text>
     <text x="277" y="65">dynamics</text><text x="277" y="82" font-size="11">+ action a<tspan font-size="9" dy="2">t</tspan></text>
@@ -51,7 +52,7 @@
     <text x="705" y="211">real</text><text x="705" y="228">o<tspan font-size="10" dy="3">t+1</tspan></text>
     <text x="650" y="293" font-size="12">z<tspan font-size="9" dy="2">t+1</tspan><tspan dy="-2"> = sg(target enc(o</tspan><tspan font-size="9" dy="2">t+1</tspan><tspan dy="-2">))</tspan></text>
   </g>
-  <g font-family="DM Sans, sans-serif" font-size="11" fill="#8b95a5" font-style="italic">
+  <g font-family="DM Sans, sans-serif" font-size="11" fill="#475569" font-style="italic">
     <text x="20" y="122">every pixel is a label · you can watch the rollout · capacity goes to all visual detail · expensive to plan with</text>
     <text x="20" y="276">no decoder anywhere · free to ignore</text>
     <text x="20" y="291">what it can't predict · cheap to plan with</text>
@@ -59,7 +60,7 @@
   </g>
   <!-- spectrum -->
   <rect x="20" y="368" width="720" height="6" rx="3" fill="url(#spec)"/>
-  <g font-family="DM Sans, sans-serif" font-size="11" text-anchor="middle" fill="#8b95a5">
+  <g font-family="DM Sans, sans-serif" font-size="11" text-anchor="middle" fill="#475569">
     <text x="20" y="358" text-anchor="start">predict pixels</text>
     <text x="740" y="358" text-anchor="end">predict embeddings</text>
     <text x="70" y="394">Finn 2016</text><text x="70" y="408">DIAMOND</text>
@@ -69,5 +70,5 @@
     <text x="660" y="394">DINO-WM · V-JEPA 2/2.1</text><text x="660" y="408">LeWorldModel · VLA-JEPA</text>
     <text x="380" y="432" font-style="italic">generative in a compressed latent sits in the middle: it still needs a decoder, but dynamics run in latent space</text>
   </g>
-  <g fill="#8b95a5"><circle cx="70" cy="371" r="4"/><circle cx="200" cy="371" r="4"/><circle cx="345" cy="371" r="4"/><circle cx="490" cy="371" r="4"/><circle cx="660" cy="371" r="4"/></g>
+  <g fill="#475569"><circle cx="70" cy="371" r="4"/><circle cx="200" cy="371" r="4"/><circle cx="345" cy="371" r="4"/><circle cx="490" cy="371" r="4"/><circle cx="660" cy="371" r="4"/></g>
 </svg>

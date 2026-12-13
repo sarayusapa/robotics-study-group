@@ -1,58 +1,59 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" role="img" aria-labelledby="title desc">
   <title id="title">Four ways to learn a representation without labels</title>
   <desc id="desc">Reconstruct: encode an image and decode it back, loss on pixels. Contrast: encode two augmented views, pull them together and push other images away. Self-distill: a student matches an EMA teacher's embedding of another view. Mask and predict: encode the visible patches and predict the hidden ones, either as pixels (MAE) or as target embeddings (I-JEPA).</desc>
-  <defs><marker id="so" markerWidth="8" markerHeight="8" refX="7" refY="2.5" orient="auto"><path d="M0 0 L7 2.5 L0 5 z" fill="#8b95a5"/></marker></defs>
-  <g stroke="#8b95a5" stroke-width="1" opacity="0.4" stroke-dasharray="3 4">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs><marker id="so" markerWidth="8" markerHeight="8" refX="7" refY="2.5" orient="auto"><path d="M0 0 L7 2.5 L0 5 z" fill="#475569"/></marker></defs>
+  <g stroke="#475569" stroke-width="1" opacity="0.4" stroke-dasharray="3 4">
     <line x1="190" y1="14" x2="190" y2="316"/><line x1="380" y1="14" x2="380" y2="316"/><line x1="570" y1="14" x2="570" y2="316"/>
   </g>
   <g font-family="DM Sans, sans-serif" font-size="13" font-weight="600" text-anchor="middle">
-    <text x="95" y="26" fill="#e0776f">1 · Reconstruct</text>
-    <text x="285" y="26" fill="#8b7cf6">2 · Contrast</text>
-    <text x="475" y="26" fill="#14b8a6">3 · Self-distill</text>
-    <text x="665" y="26" fill="#d9a441">4 · Mask &amp; predict</text>
+    <text x="95" y="26" fill="#b3261e">1 · Reconstruct</text>
+    <text x="285" y="26" fill="#6d28d9">2 · Contrast</text>
+    <text x="475" y="26" fill="#0f766e">3 · Self-distill</text>
+    <text x="665" y="26" fill="#a15c07">4 · Mask &amp; predict</text>
   </g>
-  <g font-family="DM Sans, sans-serif" font-size="11" text-anchor="middle" fill="#8b95a5" font-style="italic">
+  <g font-family="DM Sans, sans-serif" font-size="11" text-anchor="middle" fill="#475569" font-style="italic">
     <text x="95" y="42">week 6</text><text x="285" y="42">week 7's CLIP</text><text x="475" y="42">new</text><text x="665" y="42">new</text>
   </g>
   <!-- image glyphs -->
-  <g fill="none" stroke="#8b95a5" stroke-width="1.5">
+  <g fill="none" stroke="#475569" stroke-width="1.5">
     <rect x="70" y="56" width="50" height="40" rx="5"/>
     <rect x="225" y="56" width="44" height="40" rx="5"/><rect x="301" y="56" width="44" height="40" rx="5"/>
     <rect x="415" y="56" width="44" height="40" rx="5"/><rect x="491" y="56" width="44" height="40" rx="5"/>
     <rect x="640" y="56" width="50" height="40" rx="5"/>
   </g>
-  <g fill="#8b95a5" fill-opacity="0.35">
+  <g fill="#475569" fill-opacity="0.35">
     <rect x="653" y="61" width="12" height="12"/><rect x="665" y="73" width="12" height="12"/><rect x="677" y="61" width="12" height="12"/><rect x="641" y="83" width="12" height="12"/>
   </g>
-  <g fill="#e0776f" fill-opacity="0.45"><circle cx="95" cy="76" r="9"/><circle cx="243" cy="74" r="8"/><circle cx="327" cy="80" r="6"/><circle cx="433" cy="74" r="8"/><circle cx="517" cy="80" r="6"/></g>
+  <g fill="#b3261e" fill-opacity="0.45"><circle cx="95" cy="76" r="9"/><circle cx="243" cy="74" r="8"/><circle cx="327" cy="80" r="6"/><circle cx="433" cy="74" r="8"/><circle cx="517" cy="80" r="6"/></g>
   <!-- encoders -->
-  <g fill="#8b95a5" fill-opacity="0.10" stroke="#8b95a5" stroke-width="1.5">
+  <g fill="#475569" fill-opacity="0.10" stroke="#475569" stroke-width="1.5">
     <rect x="55" y="114" width="80" height="30" rx="7"/>
     <rect x="215" y="114" width="64" height="30" rx="7"/><rect x="291" y="114" width="64" height="30" rx="7"/>
     <rect x="400" y="114" width="70" height="30" rx="7"/>
     <rect x="625" y="114" width="80" height="30" rx="7"/>
   </g>
-  <rect x="482" y="114" width="70" height="30" rx="7" fill="#14b8a6" fill-opacity="0.08" stroke="#14b8a6" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <rect x="482" y="114" width="70" height="30" rx="7" fill="#0f766e" fill-opacity="0.08" stroke="#0f766e" stroke-width="1.5" stroke-dasharray="4 3"/>
   <!-- latents -->
-  <g fill="#8b95a5"><circle cx="95" cy="170" r="6"/><circle cx="247" cy="170" r="6"/><circle cx="323" cy="170" r="6"/><circle cx="435" cy="170" r="6"/><circle cx="517" cy="170" r="6"/><circle cx="665" cy="170" r="6"/></g>
+  <g fill="#475569"><circle cx="95" cy="170" r="6"/><circle cx="247" cy="170" r="6"/><circle cx="323" cy="170" r="6"/><circle cx="435" cy="170" r="6"/><circle cx="517" cy="170" r="6"/><circle cx="665" cy="170" r="6"/></g>
   <!-- outputs -->
-  <rect x="55" y="196" width="80" height="30" rx="7" fill="#e0776f" fill-opacity="0.12" stroke="#e0776f" stroke-width="1.5"/>
-  <rect x="400" y="196" width="70" height="30" rx="7" fill="#14b8a6" fill-opacity="0.12" stroke="#14b8a6" stroke-width="1.5"/>
-  <rect x="625" y="196" width="80" height="30" rx="7" fill="#d9a441" fill-opacity="0.12" stroke="#d9a441" stroke-width="1.5"/>
-  <g fill="none" stroke="#8b95a5" stroke-width="1.5" marker-end="url(#so)">
+  <rect x="55" y="196" width="80" height="30" rx="7" fill="#b3261e" fill-opacity="0.12" stroke="#b3261e" stroke-width="1.5"/>
+  <rect x="400" y="196" width="70" height="30" rx="7" fill="#0f766e" fill-opacity="0.12" stroke="#0f766e" stroke-width="1.5"/>
+  <rect x="625" y="196" width="80" height="30" rx="7" fill="#a15c07" fill-opacity="0.12" stroke="#a15c07" stroke-width="1.5"/>
+  <g fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#so)">
     <path d="M95 96 V106"/><path d="M247 96 V106"/><path d="M323 96 V106"/><path d="M437 96 V106"/><path d="M513 96 V106"/><path d="M665 96 V106"/>
     <path d="M95 144 V158"/><path d="M247 144 V158"/><path d="M323 144 V158"/><path d="M435 144 V158"/><path d="M517 144 V158"/><path d="M665 144 V158"/>
     <path d="M95 176 V188"/><path d="M435 176 V188"/><path d="M665 176 V188"/>
   </g>
   <!-- contrast pull / push -->
-  <path d="M256 170 H314" stroke="#8b7cf6" stroke-width="2"/>
-  <g fill="none" stroke="#8b7cf6" stroke-width="1.5" stroke-dasharray="3 3">
+  <path d="M256 170 H314" stroke="#6d28d9" stroke-width="2"/>
+  <g fill="none" stroke="#6d28d9" stroke-width="1.5" stroke-dasharray="3 3">
     <path d="M247 178 L228 206"/><path d="M323 178 L342 206"/>
   </g>
-  <g fill="#8b95a5" fill-opacity="0.5"><circle cx="224" cy="212" r="5"/><circle cx="346" cy="212" r="5"/></g>
+  <g fill="#475569" fill-opacity="0.5"><circle cx="224" cy="212" r="5"/><circle cx="346" cy="212" r="5"/></g>
   <!-- distill match -->
-  <path d="M470 211 C500 211 517 200 517 180" fill="none" stroke="#14b8a6" stroke-width="1.5" stroke-dasharray="4 3"/>
-  <g font-family="DM Sans, sans-serif" font-size="12" text-anchor="middle" fill="#8b95a5">
+  <path d="M470 211 C500 211 517 200 517 180" fill="none" stroke="#0f766e" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <g font-family="DM Sans, sans-serif" font-size="12" text-anchor="middle" fill="#475569">
     <text x="95" y="134">encoder</text><text x="95" y="216">decoder → x̂</text>
     <text x="247" y="134">enc</text><text x="323" y="134">enc</text>
     <text x="285" y="164" font-size="11">pull</text>
@@ -62,7 +63,7 @@
     <text x="501" y="226" font-size="11">match</text>
     <text x="665" y="134">encoder</text><text x="665" y="210" font-size="11">predict hidden</text><text x="665" y="222" font-size="11">patches</text>
   </g>
-  <g font-family="DM Sans, sans-serif" font-size="11" text-anchor="middle" fill="#8b95a5">
+  <g font-family="DM Sans, sans-serif" font-size="11" text-anchor="middle" fill="#475569">
     <text x="95" y="256">loss on pixels</text>
     <text x="95" y="274" font-style="italic">no collapse, but every</text><text x="95" y="288" font-style="italic">pixel counts equally</text>
     <text x="95" y="308" font-weight="600">VAE · Dreamer</text>

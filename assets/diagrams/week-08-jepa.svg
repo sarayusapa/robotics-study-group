@@ -1,27 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="394" viewBox="0 0 760 394" role="img" aria-labelledby="title desc">
   <title id="title">JEPA world model and three ways to prevent collapse</title>
   <desc id="desc">The context encoder embeds the current frame, a predictor uses the action to predict the next embedding, and a target encoder embeds the real next frame under stop-gradient; the loss compares the two embeddings. If the encoder outputs a constant, the loss is trivially zero. Three fixes: an EMA target encoder, a frozen pretrained encoder, or a Gaussian regulariser on the embeddings.</desc>
-  <defs><marker id="jp" markerWidth="8" markerHeight="8" refX="7" refY="2.5" orient="auto"><path d="M0 0 L7 2.5 L0 5 z" fill="#8b95a5"/></marker></defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs><marker id="jp" markerWidth="8" markerHeight="8" refX="7" refY="2.5" orient="auto"><path d="M0 0 L7 2.5 L0 5 z" fill="#475569"/></marker></defs>
   <g transform="translate(0,12)">
-  <g fill="none" stroke="#8b95a5" stroke-width="1.5">
+  <g fill="none" stroke="#475569" stroke-width="1.5">
     <rect x="20" y="30" width="70" height="48" rx="8"/>
     <rect x="20" y="120" width="70" height="48" rx="8"/>
     <rect x="270" y="0" width="60" height="26" rx="6"/>
   </g>
-  <rect x="120" y="30" width="120" height="48" rx="10" fill="#14b8a6" fill-opacity="0.12" stroke="#14b8a6" stroke-width="1.5"/>
-  <rect x="120" y="120" width="120" height="48" rx="10" fill="#14b8a6" fill-opacity="0.06" stroke="#14b8a6" stroke-width="1.5" stroke-dasharray="4 3"/>
-  <rect x="270" y="30" width="130" height="48" rx="10" fill="#8b95a5" fill-opacity="0.10" stroke="#8b95a5" stroke-width="1.5"/>
-  <rect x="430" y="30" width="70" height="48" rx="8" fill="none" stroke="#14b8a6" stroke-width="1.5"/>
-  <rect x="430" y="120" width="70" height="48" rx="8" fill="none" stroke="#14b8a6" stroke-width="1.5"/>
+  <rect x="120" y="30" width="120" height="48" rx="10" fill="#0f766e" fill-opacity="0.12" stroke="#0f766e" stroke-width="1.5"/>
+  <rect x="120" y="120" width="120" height="48" rx="10" fill="#0f766e" fill-opacity="0.06" stroke="#0f766e" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <rect x="270" y="30" width="130" height="48" rx="10" fill="#475569" fill-opacity="0.10" stroke="#475569" stroke-width="1.5"/>
+  <rect x="430" y="30" width="70" height="48" rx="8" fill="none" stroke="#0f766e" stroke-width="1.5"/>
+  <rect x="430" y="120" width="70" height="48" rx="8" fill="none" stroke="#0f766e" stroke-width="1.5"/>
   <rect x="420" y="78" width="90" height="0" fill="none"/>
-  <rect x="525" y="76" width="70" height="36" rx="8" fill="#d9a441" fill-opacity="0.14" stroke="#d9a441" stroke-width="1.5"/>
-  <rect x="615" y="30" width="125" height="128" rx="10" fill="#e0776f" fill-opacity="0.08" stroke="#e0776f" stroke-width="1.5"/>
-  <g fill="none" stroke="#8b95a5" stroke-width="1.5" marker-end="url(#jp)">
+  <rect x="525" y="76" width="70" height="36" rx="8" fill="#a15c07" fill-opacity="0.14" stroke="#a15c07" stroke-width="1.5"/>
+  <rect x="615" y="30" width="125" height="128" rx="10" fill="#b3261e" fill-opacity="0.08" stroke="#b3261e" stroke-width="1.5"/>
+  <g fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#jp)">
     <path d="M90 54 H112"/><path d="M240 54 H262"/><path d="M400 54 H422"/><path d="M300 26 V30"/>
     <path d="M90 144 H112"/><path d="M240 144 H422"/>
     <path d="M500 54 C520 54 540 62 552 70"/><path d="M500 144 C520 144 540 128 552 118"/>
   </g>
-  <g font-family="DM Sans, sans-serif" font-size="13" text-anchor="middle" fill="#8b95a5">
+  <g font-family="DM Sans, sans-serif" font-size="13" text-anchor="middle" fill="#475569">
     <text x="55" y="59">o<tspan font-size="10" dy="3">t</tspan></text>
     <text x="55" y="149">o<tspan font-size="10" dy="3">t+1</tspan></text>
     <text x="180" y="51">context encoder</text><text x="180" y="67" font-size="11">trained</text>
@@ -31,39 +32,39 @@
     <text x="465" y="59">ẑ<tspan font-size="10" dy="3">t+1</tspan></text>
     <text x="465" y="149">z<tspan font-size="10" dy="3">t+1</tspan></text>
     <text x="560" y="99" font-size="12">‖ẑ − z‖</text>
-    <text x="677" y="56" font-weight="600" fill="#e0776f">collapse</text>
+    <text x="677" y="56" font-weight="600" fill="#b3261e">collapse</text>
     <text x="677" y="82" font-size="11">if enc(o) = c</text>
     <text x="677" y="97" font-size="11">for every frame,</text>
     <text x="677" y="112" font-size="11">the loss is 0</text>
     <text x="677" y="140" font-size="11" font-style="italic">and nothing is learned</text>
   </g>
   <!-- three strategies -->
-  <g font-family="DM Sans, sans-serif" font-size="12" fill="#8b95a5" font-weight="600"><text x="20" y="206">Three ways to prevent collapse</text></g>
+  <g font-family="DM Sans, sans-serif" font-size="12" fill="#475569" font-weight="600"><text x="20" y="206">Three ways to prevent collapse</text></g>
   <g fill="none" stroke-width="1.5">
-    <rect x="20" y="218" width="230" height="150" rx="10" stroke="#14b8a6"/>
-    <rect x="265" y="218" width="230" height="150" rx="10" stroke="#d9a441"/>
-    <rect x="510" y="218" width="230" height="150" rx="10" stroke="#8b7cf6"/>
+    <rect x="20" y="218" width="230" height="150" rx="10" stroke="#0f766e"/>
+    <rect x="265" y="218" width="230" height="150" rx="10" stroke="#a15c07"/>
+    <rect x="510" y="218" width="230" height="150" rx="10" stroke="#6d28d9"/>
   </g>
   <!-- mini visuals -->
-  <g fill="none" stroke="#8b95a5" stroke-width="1.5">
+  <g fill="none" stroke="#475569" stroke-width="1.5">
     <rect x="45" y="250" width="70" height="30" rx="6"/><rect x="155" y="250" width="70" height="30" rx="6" stroke-dasharray="4 3"/>
     <rect x="290" y="250" width="180" height="30" rx="6"/>
     <rect x="535" y="250" width="80" height="30" rx="6"/>
   </g>
-  <g fill="none" stroke="#8b95a5" stroke-width="1.5" marker-end="url(#jp)"><path d="M115 265 H147"/><path d="M615 265 H637"/></g>
+  <g fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#jp)"><path d="M115 265 H147"/><path d="M615 265 H637"/></g>
   <!-- tiny gaussian -->
-  <path d="M645 278 C665 278 668 248 680 248 C692 248 695 278 715 278" fill="none" stroke="#8b7cf6" stroke-width="1.5"/>
-  <g font-family="DM Sans, sans-serif" text-anchor="middle" fill="#8b95a5">
-    <text x="135" y="240" font-size="13" font-weight="600" fill="#14b8a6">EMA target encoder</text>
+  <path d="M645 278 C665 278 668 248 680 248 C692 248 695 278 715 278" fill="none" stroke="#6d28d9" stroke-width="1.5"/>
+  <g font-family="DM Sans, sans-serif" text-anchor="middle" fill="#475569">
+    <text x="135" y="240" font-size="13" font-weight="600" fill="#0f766e">EMA target encoder</text>
     <text x="80" y="270" font-size="11">encoder θ</text><text x="190" y="270" font-size="11">target θ̄</text>
     <text x="131" y="297" font-size="10" font-style="italic">θ̄ ← τθ̄ + (1 − τ)θ</text>
     <text x="135" y="320" font-size="11">slow-moving copy breaks the</text><text x="135" y="334" font-size="11">symmetry · needs tuning</text>
     <text x="135" y="356" font-size="11" font-weight="600">I-JEPA · V-JEPA 2 / 2.1</text>
-    <text x="380" y="240" font-size="13" font-weight="600" fill="#d9a441">Frozen pretrained encoder</text>
+    <text x="380" y="240" font-size="13" font-weight="600" fill="#a15c07">Frozen pretrained encoder</text>
     <text x="380" y="270" font-size="11">DINOv2 — never updated</text>
     <text x="380" y="320" font-size="11">collapse is impossible · but no</text><text x="380" y="334" font-size="11">end-to-end learning; inherits blind spots</text>
     <text x="380" y="356" font-size="11" font-weight="600">DINO-WM · Patch Policy</text>
-    <text x="625" y="240" font-size="13" font-weight="600" fill="#8b7cf6">Gaussian regulariser</text>
+    <text x="625" y="240" font-size="13" font-weight="600" fill="#6d28d9">Gaussian regulariser</text>
     <text x="575" y="270" font-size="11">encoder</text>
     <text x="680" y="297" font-size="10" font-style="italic">z ~ N(0, I)</text>
     <text x="625" y="320" font-size="11">SIGReg pushes embeddings to an</text><text x="625" y="334" font-size="11">isotropic Gaussian · end-to-end</text>
